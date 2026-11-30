@@ -69,7 +69,7 @@ colorPicker.addEventListener('input', (event) => {
 // Zufällige Farbe auswählen (alle möglichen Farben)
 animatedTitle.addEventListener('click', () => {
     // Zufällige Farbe generieren (RGB)
-    const randomColor = `#${Math.floor(Math.random()*16777215).toString(16)}`;
+    const randomColor = `#${Math.floor(Math.random()*16777216).toString(16).padStart(6, "0")}`;
     colorPicker.value = randomColor;
     hexValue.value = randomColor.toUpperCase();
     addColor(randomColor);
